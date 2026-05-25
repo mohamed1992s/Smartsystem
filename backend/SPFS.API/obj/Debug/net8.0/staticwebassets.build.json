@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "vM3iHupgIW996cvOHGtpL+wN2ymT56hmpz+jRap0I4Q=",
+  "Source": "SPFS.API",
+  "BasePath": "_content/SPFS.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

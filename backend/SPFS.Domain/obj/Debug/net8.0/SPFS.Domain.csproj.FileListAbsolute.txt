@@ -1,0 +1,48 @@
+e:\f project\backend\SPFS.Domain\bin\Debug\net8.0\SPFS.Domain.deps.json
+e:\f project\backend\SPFS.Domain\bin\Debug\net8.0\SPFS.Domain.dll
+e:\f project\backend\SPFS.Domain\bin\Debug\net8.0\SPFS.Domain.pdb
+e:\f project\backend\SPFS.Domain\obj\Debug\net8.0\SPFS.Domain.GeneratedMSBuildEditorConfig.editorconfig
+e:\f project\backend\SPFS.Domain\obj\Debug\net8.0\SPFS.Domain.AssemblyInfoInputs.cache
+e:\f project\backend\SPFS.Domain\obj\Debug\net8.0\SPFS.Domain.AssemblyInfo.cs
+e:\f project\backend\SPFS.Domain\obj\Debug\net8.0\SPFS.Domain.csproj.CoreCompileInputs.cache
+e:\f project\backend\SPFS.Domain\obj\Debug\net8.0\SPFS.Domain.dll
+e:\f project\backend\SPFS.Domain\obj\Debug\net8.0\refint\SPFS.Domain.dll
+e:\f project\backend\SPFS.Domain\obj\Debug\net8.0\SPFS.Domain.pdb
+e:\f project\backend\SPFS.Domain\obj\Debug\net8.0\ref\SPFS.Domain.dll
+e:\f project\backend\SPFS.Domain\obj\Debug\net8.0\SPFS.Domain.csproj.AssemblyReference.cache
+E:\Final Project.1\backend\SPFS.Domain\bin\Debug\net8.0\SPFS.Domain.deps.json
+E:\Final Project.1\backend\SPFS.Domain\bin\Debug\net8.0\SPFS.Domain.dll
+E:\Final Project.1\backend\SPFS.Domain\bin\Debug\net8.0\SPFS.Domain.pdb
+E:\Final Project.1\backend\SPFS.Domain\obj\Debug\net8.0\SPFS.Domain.csproj.AssemblyReference.cache
+E:\Final Project.1\backend\SPFS.Domain\obj\Debug\net8.0\SPFS.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\Final Project.1\backend\SPFS.Domain\obj\Debug\net8.0\SPFS.Domain.AssemblyInfoInputs.cache
+E:\Final Project.1\backend\SPFS.Domain\obj\Debug\net8.0\SPFS.Domain.AssemblyInfo.cs
+E:\Final Project.1\backend\SPFS.Domain\obj\Debug\net8.0\SPFS.Domain.csproj.CoreCompileInputs.cache
+E:\Final Project.1\backend\SPFS.Domain\obj\Debug\net8.0\SPFS.Domain.dll
+E:\Final Project.1\backend\SPFS.Domain\obj\Debug\net8.0\refint\SPFS.Domain.dll
+E:\Final Project.1\backend\SPFS.Domain\obj\Debug\net8.0\SPFS.Domain.pdb
+E:\Final Project.1\backend\SPFS.Domain\obj\Debug\net8.0\ref\SPFS.Domain.dll
+F:\Final_Project_01\backend\SPFS.Domain\bin\Debug\net8.0\SPFS.Domain.deps.json
+F:\Final_Project_01\backend\SPFS.Domain\bin\Debug\net8.0\SPFS.Domain.dll
+F:\Final_Project_01\backend\SPFS.Domain\bin\Debug\net8.0\SPFS.Domain.pdb
+F:\Final_Project_01\backend\SPFS.Domain\obj\Debug\net8.0\SPFS.Domain.csproj.AssemblyReference.cache
+F:\Final_Project_01\backend\SPFS.Domain\obj\Debug\net8.0\SPFS.Domain.GeneratedMSBuildEditorConfig.editorconfig
+F:\Final_Project_01\backend\SPFS.Domain\obj\Debug\net8.0\SPFS.Domain.AssemblyInfoInputs.cache
+F:\Final_Project_01\backend\SPFS.Domain\obj\Debug\net8.0\SPFS.Domain.AssemblyInfo.cs
+F:\Final_Project_01\backend\SPFS.Domain\obj\Debug\net8.0\SPFS.Domain.csproj.CoreCompileInputs.cache
+F:\Final_Project_01\backend\SPFS.Domain\obj\Debug\net8.0\SPFS.Domain.dll
+F:\Final_Project_01\backend\SPFS.Domain\obj\Debug\net8.0\refint\SPFS.Domain.dll
+F:\Final_Project_01\backend\SPFS.Domain\obj\Debug\net8.0\SPFS.Domain.pdb
+F:\Final_Project_01\backend\SPFS.Domain\obj\Debug\net8.0\ref\SPFS.Domain.dll
+E:\ChatAli2\backend\SPFS.Domain\bin\Debug\net8.0\SPFS.Domain.deps.json
+E:\ChatAli2\backend\SPFS.Domain\bin\Debug\net8.0\SPFS.Domain.dll
+E:\ChatAli2\backend\SPFS.Domain\bin\Debug\net8.0\SPFS.Domain.pdb
+E:\ChatAli2\backend\SPFS.Domain\obj\Debug\net8.0\SPFS.Domain.csproj.AssemblyReference.cache
+E:\ChatAli2\backend\SPFS.Domain\obj\Debug\net8.0\SPFS.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\ChatAli2\backend\SPFS.Domain\obj\Debug\net8.0\SPFS.Domain.AssemblyInfoInputs.cache
+E:\ChatAli2\backend\SPFS.Domain\obj\Debug\net8.0\SPFS.Domain.AssemblyInfo.cs
+E:\ChatAli2\backend\SPFS.Domain\obj\Debug\net8.0\SPFS.Domain.csproj.CoreCompileInputs.cache
+E:\ChatAli2\backend\SPFS.Domain\obj\Debug\net8.0\SPFS.Domain.dll
+E:\ChatAli2\backend\SPFS.Domain\obj\Debug\net8.0\refint\SPFS.Domain.dll
+E:\ChatAli2\backend\SPFS.Domain\obj\Debug\net8.0\SPFS.Domain.pdb
+E:\ChatAli2\backend\SPFS.Domain\obj\Debug\net8.0\ref\SPFS.Domain.dll

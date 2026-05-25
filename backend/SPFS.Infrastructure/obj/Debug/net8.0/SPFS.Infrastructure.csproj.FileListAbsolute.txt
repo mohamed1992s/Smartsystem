@@ -1,0 +1,76 @@
+e:\f project\backend\SPFS.Infrastructure\bin\Debug\net8.0\SPFS.Infrastructure.deps.json
+e:\f project\backend\SPFS.Infrastructure\bin\Debug\net8.0\SPFS.Infrastructure.runtimeconfig.json
+e:\f project\backend\SPFS.Infrastructure\bin\Debug\net8.0\SPFS.Infrastructure.dll
+e:\f project\backend\SPFS.Infrastructure\bin\Debug\net8.0\SPFS.Infrastructure.pdb
+e:\f project\backend\SPFS.Infrastructure\bin\Debug\net8.0\SPFS.Application.dll
+e:\f project\backend\SPFS.Infrastructure\bin\Debug\net8.0\SPFS.Domain.dll
+e:\f project\backend\SPFS.Infrastructure\bin\Debug\net8.0\SPFS.Application.pdb
+e:\f project\backend\SPFS.Infrastructure\bin\Debug\net8.0\SPFS.Domain.pdb
+e:\f project\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Infrastructure.csproj.AssemblyReference.cache
+e:\f project\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+e:\f project\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Infrastructure.AssemblyInfoInputs.cache
+e:\f project\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Infrastructure.AssemblyInfo.cs
+e:\f project\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Infrastructure.csproj.CoreCompileInputs.cache
+e:\f project\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Inf.D47E7FF5.Up2Date
+e:\f project\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Infrastructure.dll
+e:\f project\backend\SPFS.Infrastructure\obj\Debug\net8.0\refint\SPFS.Infrastructure.dll
+e:\f project\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Infrastructure.pdb
+e:\f project\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Infrastructure.genruntimeconfig.cache
+e:\f project\backend\SPFS.Infrastructure\obj\Debug\net8.0\ref\SPFS.Infrastructure.dll
+E:\Final Project.1\backend\SPFS.Infrastructure\bin\Debug\net8.0\SPFS.Infrastructure.deps.json
+E:\Final Project.1\backend\SPFS.Infrastructure\bin\Debug\net8.0\SPFS.Infrastructure.runtimeconfig.json
+E:\Final Project.1\backend\SPFS.Infrastructure\bin\Debug\net8.0\SPFS.Infrastructure.dll
+E:\Final Project.1\backend\SPFS.Infrastructure\bin\Debug\net8.0\SPFS.Infrastructure.pdb
+E:\Final Project.1\backend\SPFS.Infrastructure\bin\Debug\net8.0\SPFS.Application.dll
+E:\Final Project.1\backend\SPFS.Infrastructure\bin\Debug\net8.0\SPFS.Domain.dll
+E:\Final Project.1\backend\SPFS.Infrastructure\bin\Debug\net8.0\SPFS.Application.pdb
+E:\Final Project.1\backend\SPFS.Infrastructure\bin\Debug\net8.0\SPFS.Domain.pdb
+E:\Final Project.1\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Infrastructure.csproj.AssemblyReference.cache
+E:\Final Project.1\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\Final Project.1\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Infrastructure.AssemblyInfoInputs.cache
+E:\Final Project.1\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Infrastructure.AssemblyInfo.cs
+E:\Final Project.1\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Infrastructure.csproj.CoreCompileInputs.cache
+E:\Final Project.1\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Inf.D47E7FF5.Up2Date
+E:\Final Project.1\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Infrastructure.dll
+E:\Final Project.1\backend\SPFS.Infrastructure\obj\Debug\net8.0\refint\SPFS.Infrastructure.dll
+E:\Final Project.1\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Infrastructure.pdb
+E:\Final Project.1\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Infrastructure.genruntimeconfig.cache
+E:\Final Project.1\backend\SPFS.Infrastructure\obj\Debug\net8.0\ref\SPFS.Infrastructure.dll
+F:\Final_Project_01\backend\SPFS.Infrastructure\bin\Debug\net8.0\SPFS.Infrastructure.deps.json
+F:\Final_Project_01\backend\SPFS.Infrastructure\bin\Debug\net8.0\SPFS.Infrastructure.runtimeconfig.json
+F:\Final_Project_01\backend\SPFS.Infrastructure\bin\Debug\net8.0\SPFS.Infrastructure.dll
+F:\Final_Project_01\backend\SPFS.Infrastructure\bin\Debug\net8.0\SPFS.Infrastructure.pdb
+F:\Final_Project_01\backend\SPFS.Infrastructure\bin\Debug\net8.0\SPFS.Application.dll
+F:\Final_Project_01\backend\SPFS.Infrastructure\bin\Debug\net8.0\SPFS.Domain.dll
+F:\Final_Project_01\backend\SPFS.Infrastructure\bin\Debug\net8.0\SPFS.Application.pdb
+F:\Final_Project_01\backend\SPFS.Infrastructure\bin\Debug\net8.0\SPFS.Domain.pdb
+F:\Final_Project_01\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Infrastructure.csproj.AssemblyReference.cache
+F:\Final_Project_01\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+F:\Final_Project_01\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Infrastructure.AssemblyInfoInputs.cache
+F:\Final_Project_01\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Infrastructure.AssemblyInfo.cs
+F:\Final_Project_01\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Infrastructure.csproj.CoreCompileInputs.cache
+F:\Final_Project_01\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Inf.D47E7FF5.Up2Date
+F:\Final_Project_01\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Infrastructure.dll
+F:\Final_Project_01\backend\SPFS.Infrastructure\obj\Debug\net8.0\refint\SPFS.Infrastructure.dll
+F:\Final_Project_01\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Infrastructure.pdb
+F:\Final_Project_01\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Infrastructure.genruntimeconfig.cache
+F:\Final_Project_01\backend\SPFS.Infrastructure\obj\Debug\net8.0\ref\SPFS.Infrastructure.dll
+E:\ChatAli2\backend\SPFS.Infrastructure\bin\Debug\net8.0\SPFS.Infrastructure.deps.json
+E:\ChatAli2\backend\SPFS.Infrastructure\bin\Debug\net8.0\SPFS.Infrastructure.runtimeconfig.json
+E:\ChatAli2\backend\SPFS.Infrastructure\bin\Debug\net8.0\SPFS.Infrastructure.dll
+E:\ChatAli2\backend\SPFS.Infrastructure\bin\Debug\net8.0\SPFS.Infrastructure.pdb
+E:\ChatAli2\backend\SPFS.Infrastructure\bin\Debug\net8.0\SPFS.Application.dll
+E:\ChatAli2\backend\SPFS.Infrastructure\bin\Debug\net8.0\SPFS.Domain.dll
+E:\ChatAli2\backend\SPFS.Infrastructure\bin\Debug\net8.0\SPFS.Application.pdb
+E:\ChatAli2\backend\SPFS.Infrastructure\bin\Debug\net8.0\SPFS.Domain.pdb
+E:\ChatAli2\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Infrastructure.csproj.AssemblyReference.cache
+E:\ChatAli2\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\ChatAli2\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Infrastructure.AssemblyInfoInputs.cache
+E:\ChatAli2\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Infrastructure.AssemblyInfo.cs
+E:\ChatAli2\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Infrastructure.csproj.CoreCompileInputs.cache
+E:\ChatAli2\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Inf.D47E7FF5.Up2Date
+E:\ChatAli2\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Infrastructure.dll
+E:\ChatAli2\backend\SPFS.Infrastructure\obj\Debug\net8.0\refint\SPFS.Infrastructure.dll
+E:\ChatAli2\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Infrastructure.pdb
+E:\ChatAli2\backend\SPFS.Infrastructure\obj\Debug\net8.0\SPFS.Infrastructure.genruntimeconfig.cache
+E:\ChatAli2\backend\SPFS.Infrastructure\obj\Debug\net8.0\ref\SPFS.Infrastructure.dll

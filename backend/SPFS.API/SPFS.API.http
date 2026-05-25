@@ -1,0 +1,6 @@
+@SPFS.API_HostAddress = http://localhost:5194
+
+GET {{SPFS.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

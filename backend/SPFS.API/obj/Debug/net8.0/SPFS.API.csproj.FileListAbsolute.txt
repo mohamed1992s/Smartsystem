@@ -1,0 +1,626 @@
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\appsettings.Development.json
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\appsettings.json
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\SPFS.API.staticwebassets.endpoints.json
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\SPFS.API.exe
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\SPFS.API.deps.json
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\SPFS.API.runtimeconfig.json
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\SPFS.API.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\SPFS.API.pdb
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Azure.Core.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Azure.Identity.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Bcl.TimeProvider.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\System.Drawing.Common.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\System.Memory.Data.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\System.Runtime.Caching.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\System.Security.Permissions.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\System.Windows.Extensions.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\SPFS.Application.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\SPFS.Domain.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\SPFS.Infrastructure.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\SPFS.Application.pdb
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\SPFS.Infrastructure.pdb
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\SPFS.Domain.pdb
+e:\f project\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.csproj.AssemblyReference.cache
+e:\f project\backend\SPFS.API\obj\Debug\net8.0\rpswa.dswa.cache.json
+e:\f project\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.GeneratedMSBuildEditorConfig.editorconfig
+e:\f project\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.AssemblyInfoInputs.cache
+e:\f project\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.AssemblyInfo.cs
+e:\f project\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.csproj.CoreCompileInputs.cache
+e:\f project\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.MvcApplicationPartsAssemblyInfo.cs
+e:\f project\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.MvcApplicationPartsAssemblyInfo.cache
+e:\f project\backend\SPFS.API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+e:\f project\backend\SPFS.API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+e:\f project\backend\SPFS.API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+e:\f project\backend\SPFS.API\obj\Debug\net8.0\scopedcss\bundle\SPFS.API.styles.css
+e:\f project\backend\SPFS.API\obj\Debug\net8.0\staticwebassets.build.json
+e:\f project\backend\SPFS.API\obj\Debug\net8.0\staticwebassets.build.json.cache
+e:\f project\backend\SPFS.API\obj\Debug\net8.0\staticwebassets.development.json
+e:\f project\backend\SPFS.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+e:\f project\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.csproj.Up2Date
+e:\f project\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.dll
+e:\f project\backend\SPFS.API\obj\Debug\net8.0\refint\SPFS.API.dll
+e:\f project\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.pdb
+e:\f project\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.genruntimeconfig.cache
+e:\f project\backend\SPFS.API\obj\Debug\net8.0\ref\SPFS.API.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Humanizer.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\Mono.TextTemplating.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\System.CodeDom.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\System.Composition.Convention.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\System.Composition.Hosting.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\System.Composition.Runtime.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\System.Composition.TypedParts.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+e:\f project\backend\SPFS.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\appsettings.Development.json
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\appsettings.json
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\SPFS.API.staticwebassets.endpoints.json
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\SPFS.API.exe
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\SPFS.API.deps.json
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\SPFS.API.runtimeconfig.json
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\SPFS.API.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\SPFS.API.pdb
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Azure.Core.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Azure.Identity.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Humanizer.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Bcl.TimeProvider.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Mono.TextTemplating.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\System.CodeDom.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\System.Composition.Convention.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\System.Composition.Hosting.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\System.Composition.Runtime.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\System.Composition.TypedParts.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\System.Drawing.Common.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\System.Memory.Data.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\System.Runtime.Caching.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\System.Security.Permissions.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\System.Windows.Extensions.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\SPFS.Application.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\SPFS.Domain.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\SPFS.Infrastructure.dll
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\SPFS.Application.pdb
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\SPFS.Infrastructure.pdb
+E:\Final Project.1\backend\SPFS.API\bin\Debug\net8.0\SPFS.Domain.pdb
+E:\Final Project.1\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.csproj.AssemblyReference.cache
+E:\Final Project.1\backend\SPFS.API\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\Final Project.1\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.GeneratedMSBuildEditorConfig.editorconfig
+E:\Final Project.1\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.AssemblyInfoInputs.cache
+E:\Final Project.1\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.AssemblyInfo.cs
+E:\Final Project.1\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.csproj.CoreCompileInputs.cache
+E:\Final Project.1\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.MvcApplicationPartsAssemblyInfo.cs
+E:\Final Project.1\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.MvcApplicationPartsAssemblyInfo.cache
+E:\Final Project.1\backend\SPFS.API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+E:\Final Project.1\backend\SPFS.API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+E:\Final Project.1\backend\SPFS.API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+E:\Final Project.1\backend\SPFS.API\obj\Debug\net8.0\scopedcss\bundle\SPFS.API.styles.css
+E:\Final Project.1\backend\SPFS.API\obj\Debug\net8.0\staticwebassets.build.json
+E:\Final Project.1\backend\SPFS.API\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\Final Project.1\backend\SPFS.API\obj\Debug\net8.0\staticwebassets.development.json
+E:\Final Project.1\backend\SPFS.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\Final Project.1\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.csproj.Up2Date
+E:\Final Project.1\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.dll
+E:\Final Project.1\backend\SPFS.API\obj\Debug\net8.0\refint\SPFS.API.dll
+E:\Final Project.1\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.pdb
+E:\Final Project.1\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.genruntimeconfig.cache
+E:\Final Project.1\backend\SPFS.API\obj\Debug\net8.0\ref\SPFS.API.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\appsettings.Development.json
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\appsettings.json
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\SPFS.API.exe
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\SPFS.API.deps.json
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\SPFS.API.runtimeconfig.json
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\SPFS.API.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\SPFS.API.pdb
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Azure.Core.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Azure.Identity.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Humanizer.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Bcl.TimeProvider.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Mono.TextTemplating.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\System.CodeDom.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\System.Composition.Convention.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\System.Composition.Hosting.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\System.Composition.Runtime.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\System.Composition.TypedParts.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\System.Drawing.Common.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\System.Memory.Data.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\System.Runtime.Caching.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\System.Security.Permissions.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\System.Windows.Extensions.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\SPFS.Application.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\SPFS.Domain.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\SPFS.Infrastructure.dll
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\SPFS.Application.pdb
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\SPFS.Infrastructure.pdb
+F:\Final_Project_01\backend\SPFS.API\bin\Debug\net8.0\SPFS.Domain.pdb
+F:\Final_Project_01\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.csproj.AssemblyReference.cache
+F:\Final_Project_01\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.GeneratedMSBuildEditorConfig.editorconfig
+F:\Final_Project_01\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.AssemblyInfoInputs.cache
+F:\Final_Project_01\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.AssemblyInfo.cs
+F:\Final_Project_01\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.csproj.CoreCompileInputs.cache
+F:\Final_Project_01\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.MvcApplicationPartsAssemblyInfo.cs
+F:\Final_Project_01\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.MvcApplicationPartsAssemblyInfo.cache
+F:\Final_Project_01\backend\SPFS.API\obj\Debug\net8.0\staticwebassets.build.json
+F:\Final_Project_01\backend\SPFS.API\obj\Debug\net8.0\staticwebassets.development.json
+F:\Final_Project_01\backend\SPFS.API\obj\Debug\net8.0\staticwebassets\msbuild.SPFS.API.Microsoft.AspNetCore.StaticWebAssets.props
+F:\Final_Project_01\backend\SPFS.API\obj\Debug\net8.0\staticwebassets\msbuild.build.SPFS.API.props
+F:\Final_Project_01\backend\SPFS.API\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.SPFS.API.props
+F:\Final_Project_01\backend\SPFS.API\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.SPFS.API.props
+F:\Final_Project_01\backend\SPFS.API\obj\Debug\net8.0\staticwebassets.pack.json
+F:\Final_Project_01\backend\SPFS.API\obj\Debug\net8.0\scopedcss\bundle\SPFS.API.styles.css
+F:\Final_Project_01\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.csproj.Up2Date
+F:\Final_Project_01\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.dll
+F:\Final_Project_01\backend\SPFS.API\obj\Debug\net8.0\refint\SPFS.API.dll
+F:\Final_Project_01\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.pdb
+F:\Final_Project_01\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.genruntimeconfig.cache
+F:\Final_Project_01\backend\SPFS.API\obj\Debug\net8.0\ref\SPFS.API.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\appsettings.Development.json
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\appsettings.json
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\SPFS.API.staticwebassets.endpoints.json
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\SPFS.API.exe
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\SPFS.API.deps.json
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\SPFS.API.runtimeconfig.json
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\SPFS.API.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\SPFS.API.pdb
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Azure.Core.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Azure.Identity.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Humanizer.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Bcl.TimeProvider.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Mono.TextTemplating.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\System.CodeDom.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\System.Composition.Convention.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\System.Composition.Hosting.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\System.Composition.Runtime.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\System.Composition.TypedParts.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\System.Drawing.Common.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\System.Memory.Data.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\System.Runtime.Caching.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\System.Security.Permissions.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\System.Windows.Extensions.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\SPFS.Application.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\SPFS.Domain.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\SPFS.Infrastructure.dll
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\SPFS.Application.pdb
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\SPFS.Infrastructure.pdb
+E:\ChatAli2\backend\SPFS.API\bin\Debug\net8.0\SPFS.Domain.pdb
+E:\ChatAli2\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.csproj.AssemblyReference.cache
+E:\ChatAli2\backend\SPFS.API\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\ChatAli2\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.GeneratedMSBuildEditorConfig.editorconfig
+E:\ChatAli2\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.AssemblyInfoInputs.cache
+E:\ChatAli2\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.AssemblyInfo.cs
+E:\ChatAli2\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.csproj.CoreCompileInputs.cache
+E:\ChatAli2\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.MvcApplicationPartsAssemblyInfo.cs
+E:\ChatAli2\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.MvcApplicationPartsAssemblyInfo.cache
+E:\ChatAli2\backend\SPFS.API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+E:\ChatAli2\backend\SPFS.API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+E:\ChatAli2\backend\SPFS.API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+E:\ChatAli2\backend\SPFS.API\obj\Debug\net8.0\scopedcss\bundle\SPFS.API.styles.css
+E:\ChatAli2\backend\SPFS.API\obj\Debug\net8.0\staticwebassets.build.json
+E:\ChatAli2\backend\SPFS.API\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\ChatAli2\backend\SPFS.API\obj\Debug\net8.0\staticwebassets.development.json
+E:\ChatAli2\backend\SPFS.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\ChatAli2\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.csproj.Up2Date
+E:\ChatAli2\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.dll
+E:\ChatAli2\backend\SPFS.API\obj\Debug\net8.0\refint\SPFS.API.dll
+E:\ChatAli2\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.pdb
+E:\ChatAli2\backend\SPFS.API\obj\Debug\net8.0\SPFS.API.genruntimeconfig.cache
+E:\ChatAli2\backend\SPFS.API\obj\Debug\net8.0\ref\SPFS.API.dll
